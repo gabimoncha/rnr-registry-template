@@ -24,7 +24,7 @@ See the [community resources](./COMMUNITY_RESOURCES.md) for community-maintained
 
 ## License
 
-Licensed under the [MIT license](/LICENSE).
+Changes and additions by gabimoncha are licensed under the MIT + NO CLAUDE License (MITNC-1.0). The upstream base by Founded Labs remains under the MIT license. See [LICENSE](/LICENSE) for both.
 
 ## Credits
 
